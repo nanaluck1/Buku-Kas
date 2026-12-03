@@ -1,6 +1,6 @@
 @file:OptIn(ExperimentalMaterial3Api::class)
 
-package com.example.bukukas
+package id.mustikabuana.kasrapi
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -35,7 +35,7 @@ fun LayarBeranda(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Buku Kas", fontWeight = FontWeight.Bold) },
+                title = { Text("KasRapi", fontWeight = FontWeight.Bold) },
                 actions = {
                     TextButton(onClick = { onBuka(Layar.LAPORAN) }) { Text("Laporan") }
                     Box {

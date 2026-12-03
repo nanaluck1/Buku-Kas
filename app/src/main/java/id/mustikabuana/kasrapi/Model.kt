@@ -1,4 +1,4 @@
-package com.example.bukukas
+package id.mustikabuana.kasrapi
 
 enum class JenisKas { MASUK, KELUAR, TRANSFER }
 

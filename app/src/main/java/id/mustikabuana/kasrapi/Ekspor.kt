@@ -1,4 +1,4 @@
-package com.example.bukukas
+package id.mustikabuana.kasrapi
 
 import android.graphics.Paint
 import android.graphics.Typeface
@@ -14,7 +14,7 @@ object Ekspor {
             sb.append(kolom.joinToString(";") { "\"" + it.replace("\"", "\"\"") + "\"" })
             sb.append("\r\n")
         }
-        baris("LAPORAN BUKU KAS")
+        baris("LAPORAN KASRAPI")
         baris("Periode", lap.periode)
         baris("Dompet", lap.namaDompet)
         baris()
@@ -94,7 +94,7 @@ object Ekspor {
 
         // Judul
         y += 10f
-        teks("Laporan Buku Kas", margin, judul)
+        teks("Laporan KasRapi", margin, judul)
         y += 20f
         teks("Periode: ${lap.periode}", margin, biasa)
         y += 14f

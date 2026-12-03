@@ -1,4 +1,4 @@
-package com.example.bukukas
+package id.mustikabuana.kasrapi
 
 import android.content.Context
 import org.json.JSONArray
@@ -11,7 +11,7 @@ object Penyimpanan {
 
     fun keJson(d: DataKas): String {
         val o = JSONObject()
-        o.put("aplikasi", "BukuKas")
+        o.put("aplikasi", "KasRapi")
         o.put("versi", 2)
         o.put("dibuat", System.currentTimeMillis())
         val dompet = JSONArray()

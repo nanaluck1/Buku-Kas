@@ -1,4 +1,4 @@
-package com.example.bukukas
+package id.mustikabuana.kasrapi
 
 import android.content.Context
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -48,7 +48,7 @@ fun LayarBackup(data: DataKas, ubah: (DataKas) -> Unit, onKembali: () -> Unit) {
                 } ?: throw IllegalStateException("File kosong")
                 dataPulih = Penyimpanan.dariJson(teks)
             } catch (e: Exception) {
-                context.toast("File ini bukan backup Buku Kas yang valid")
+                context.toast("File ini bukan backup KasRapi yang valid")
             }
         }
     }
@@ -94,7 +94,7 @@ fun LayarBackup(data: DataKas, ubah: (DataKas) -> Unit, onKembali: () -> Unit) {
 
             Button(
                 onClick = {
-                    launcherBackup.launch("BukuKas-backup-${formatUntukFile(System.currentTimeMillis())}.json")
+                    launcherBackup.launch("KasRapi-backup-${formatUntukFile(System.currentTimeMillis())}.json")
                 },
                 modifier = Modifier.fillMaxWidth()
             ) { Text("Buat Backup") }
@@ -112,7 +112,7 @@ fun LayarBackup(data: DataKas, ubah: (DataKas) -> Unit, onKembali: () -> Unit) {
                         "3. Pilih folder, lalu tekan Simpan.\n\n" +
                         "Untuk backup lokal, pilih folder di memori HP (misalnya Download).\n\n" +
                         "Untuk memulihkan, tekan \"Pulihkan dari Backup\" lalu pilih file " +
-                        "BukuKas-backup-....json dari HP atau Drive.",
+                        "KasRapi-backup-....json dari HP atau Drive.",
                 style = MaterialTheme.typography.bodyMedium
             )
         }
