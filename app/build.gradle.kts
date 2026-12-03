@@ -11,8 +11,8 @@ android {
         applicationId = "com.example.bukukas"
         minSdk = 24
         targetSdk = 34
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.2"
     }
 
     // Kunci tetap: APK baru bisa menimpa versi lama tanpa uninstall (data tidak hilang)
@@ -50,4 +50,5 @@ dependencies {
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.material3:material3")
+    implementation("androidx.compose.material:material-icons-core")
 }
